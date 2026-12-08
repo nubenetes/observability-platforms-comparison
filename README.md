@@ -64,8 +64,8 @@ This repository includes a comprehensive multi-format educational series synthes
 | 6 | 📽️ Video Guide | [**Air-Gapped Observability: 7 Pillars & SLO Metrics**](https://www.youtube.com/watch?v=AknmFwjITHo) | The 7 Pillars, PromQL Math & SLO Metrics | 🇺🇸 English *(CC 20+)* | `10:05` | [▶️ Watch Video](https://www.youtube.com/watch?v=AknmFwjITHo) |
 | 7 | 📽️ Video Guide | [**Air-Gapped Observability: Diagnosing Unknown Unknowns**](https://www.youtube.com/watch?v=AeDhNiCUlBs) | Unknown Unknowns, Kafka & Database Diagnostics | 🇺🇸 English *(CC 20+)* | `9:06` | [▶️ Watch Video](https://www.youtube.com/watch?v=AeDhNiCUlBs) |
 | 8 | 📽️ Video Guide | [**Air-Gapped Observability Strategy: 12 Platforms & TCO**](https://www.youtube.com/watch?v=22ELDrv1i4o) | 12 Platforms Matrix, Decision Tiers & FinOps TCO | 🇺🇸 English *(CC 20+)* | `8:33` | [▶️ Watch Video](https://www.youtube.com/watch?v=22ELDrv1i4o) |
-| 9 | 🎙️ **Podcast** | [**Air Gapped Observability: 12 Platforms Comparison & TCO**](https://www.youtube.com/watch?v=b8RVbo6ecUg) | Master Comparison, 3 Tiers & 3-Year FinOps TCO | 🇺🇸 English *(CC 20+)* | `55:23` | [▶️ Listen to Podcast](https://www.youtube.com/watch?v=b8RVbo6ecUg) |
-| 10 | 🎙️ **Podcast** | [**Observabilidad en Entornos Air Gapped: 12 Plataformas**](https://www.youtube.com/watch?v=xyBbVX3wbqM) | Arquitectura Air-Gapped, 7 Pilares y TCO Real | 🇪🇸 Spanish *(CC 20+)* | `17:17` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=xyBbVX3wbqM) |
+| 9 | 🎙️ **Podcast** | [**Air Gapped Observability: 12 Platforms Comparison & TCO**](https://www.youtube.com/watch?v=NNuMbav6Jgo) | Master Comparison, 3 Tiers & 3-Year FinOps TCO | 🇺🇸 English *(CC 20+)* | `55:23` | [▶️ Listen to Podcast](https://www.youtube.com/watch?v=NNuMbav6Jgo) |
+| 10 | 🎙️ **Podcast** | [**Observabilidad en Entornos Air Gapped: 12 Plataformas**](https://www.youtube.com/watch?v=gh4qMfbD5lM) | Arquitectura Air-Gapped, 7 Pilares y TCO Real | 🇪🇸 Spanish *(CC 20+)* | `17:17` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=gh4qMfbD5lM) |
 | 11 | 📽️ Video Guide | [**OBI vs. Legacy Observability: eBPF Revolution**](https://www.youtube.com/watch?v=LhDhokgkiqg) | Kernel-First eBPF Architecture & Data Plane | 🇺🇸 English *(CC 20+)* | `8:38` | [▶️ Watch Video](https://www.youtube.com/watch?v=LhDhokgkiqg) |
 | 12 | 📽️ Video Guide | [**Análisis de OBI eBPF: Correlación Zero-Code**](https://www.youtube.com/watch?v=n-Ha2MPAoi0) | Correlación Zero-Code, Arquitectura eBPF y TCO | 🇪🇸 Spanish *(CC 20+)* | `6:56` | [▶️ Watch Video](https://www.youtube.com/watch?v=n-Ha2MPAoi0) |
 
@@ -1009,8 +1009,8 @@ flowchart LR
 - 📝 **Description**: The definitive executive strategy session and procurement playbook for enterprise platform engineering teams. Deconstructs the real total cost of ownership (TCO) between open-source DIY stacks and commercial platforms, establishing 3 clear strategic decision tiers: Tier 1 Turnkey Commercial (Dynatrace Managed), Tier 2 Viable Alternatives (Instana, Elastic), and Tier 3 Engineered OSS (Grafana LGTM).
 
 ##### 9. Air Gapped Observability: 12 Platforms Comparison & TCO Analysis
-- 🔗 **Link**: [https://www.youtube.com/watch?v=b8RVbo6ecUg](https://www.youtube.com/watch?v=b8RVbo6ecUg)
-- 🛠️ **Studio Edit**: [https://studio.youtube.com/video/b8RVbo6ecUg/edit](https://studio.youtube.com/video/b8RVbo6ecUg/edit)
+- 🔗 **Link**: [https://www.youtube.com/watch?v=NNuMbav6Jgo](https://www.youtube.com/watch?v=NNuMbav6Jgo)
+- 🛠️ **Studio Edit**: [https://studio.youtube.com/video/NNuMbav6Jgo/edit](https://studio.youtube.com/video/NNuMbav6Jgo/edit)
 - 🎙️ **Format**: 🎙️ Deep Dive Podcast (Conversational Masterclass)
 - 🏷️ **Category**: 12 Platforms Matrix, Decision Tiers & FinOps TCO
 - 🌐 **Origin Language**: English (Subtitles in 20+ languages)
@@ -1018,8 +1018,8 @@ flowchart LR
 - 📝 **Description**: Exhaustive architectural podcast masterclass deconstructing enterprise full-stack observability inside strictly disconnected (air-gapped) hybrid cloud environments. Evaluates 12 market-leading platforms across 3 strategic decision tiers (Dynatrace Managed, IBM Instana, Elastic ECK, Grafana LGTM, Prometheus), analyzes real 3-year FinOps TCO (licensing vs storage and engineering maintenance toil), and deconstructs why pure SaaS tools are disqualified by zero-egress mandates.
 
 ##### 10. Observabilidad en Entornos Air Gapped: Evaluación de 12 Plataformas
-- 🔗 **Link**: [https://www.youtube.com/watch?v=xyBbVX3wbqM](https://www.youtube.com/watch?v=xyBbVX3wbqM)
-- 🛠️ **Studio Edit**: [https://studio.youtube.com/video/xyBbVX3wbqM/edit](https://studio.youtube.com/video/xyBbVX3wbqM/edit)
+- 🔗 **Link**: [https://www.youtube.com/watch?v=gh4qMfbD5lM](https://www.youtube.com/watch?v=gh4qMfbD5lM)
+- 🛠️ **Studio Edit**: [https://studio.youtube.com/video/gh4qMfbD5lM/edit](https://studio.youtube.com/video/gh4qMfbD5lM/edit)
 - 🎙️ **Format**: 🎙️ Deep Dive Podcast (Conversational Masterclass en Español)
 - 🏷️ **Category**: Arquitectura Air-Gapped, 7 Pilares y Evaluación de Plataformas
 - 🌐 **Origin Language**: Spanish (Subtitles in 20+ languages)
